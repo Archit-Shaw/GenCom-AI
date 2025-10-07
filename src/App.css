@@ -1,0 +1,56 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: var(--primary-bg);
+  color: #fff;
+  overflow-x: hidden;
+  transition: all 0.3s ease;
+}
+
+:root {
+  --primary-bg: #09090B;
+  --secondary-bg: #141319;
+  --tertiary-bg: #17171C;
+}
+
+.sp-text {
+  background: conic-gradient(at top, #c084fc, #a855f7);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  outline: none;
+}
+
+textarea, input {
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+select {
+  font-family: inherit;
+}
+
+.icon {
+  padding: 15px;
+  font-size: 20px;
+  border: 1px solid var(--tertiary-bg);
+  border-radius: 10px;
+  background-color: var(--secondary-bg);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.icon:hover {
+  background-color: var(--tertiary-bg);
+}
